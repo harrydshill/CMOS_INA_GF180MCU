@@ -1139,3 +1139,9 @@ C {lab_pin.sym} 2940 -900 0 0 {name=pdum6_1 sig_type=std_logic lab=PSUP_LV}
 C {lab_pin.sym} 2980 -870 0 1 {name=pdum6_2 sig_type=std_logic lab=PSUP_LV}
 C {lab_pin.sym} 2980 -900 0 1 {name=pdum6_3 sig_type=std_logic lab=PSUP_LV}
 T {Dummy devices: match the layout's edge dummies (all terminals on the rail). Added for LVS, 3 Dec 2026 (Claude).} 2000 -1000 0 0 0.3 0.3 {}
+C {opin.sym} -850 300 0 0 {name=ppin100 lab=Vcmfb}
+C {opin.sym} -850 340 0 0 {name=ppin101 lab=vb1}
+C {opin.sym} -850 380 0 0 {name=ppin102 lab=vb2}
+C {opin.sym} -850 420 0 0 {name=ppin103 lab=vb3}
+C {opin.sym} -850 460 0 0 {name=ppin104 lab=vbnab}
+C {opin.sym} -850 500 0 0 {name=ppin105 lab=vbpab}

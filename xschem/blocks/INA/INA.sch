@@ -55,7 +55,6 @@ C {ipin.sym} -660 80 0 0 {name=p27 lab=CONF1
 C {ipin.sym} -100 0 0 0 {name=p34 lab=VOCM
 }
 C {lab_wire.sym} 50 -120 0 1 {name=p7 sig_type=std_logic lab=PSUP_LV}
-C {noconn.sym} -30 -100 0 0 {name=l2}
 C {blocks/fdda_lv/fdda_lv.sym} -140 -50 0 0 {name=x1}
 C {lab_wire.sym} -400 -40 0 0 {name=p6 sig_type=std_logic lab=R+}
 C {lab_wire.sym} -400 40 0 0 {name=p8 sig_type=std_logic lab=R-}
@@ -72,3 +71,25 @@ C {lab_wire.sym} -560 80 0 0 {name=p26 sig_type=std_logic lab=CONF1
 }
 C {lab_wire.sym} -560 100 0 0 {name=p28 sig_type=std_logic lab=CONF2
 }
+C {opin.sym} -850 400 0 0 {name=ppin200 lab=CMFB_P}
+C {opin.sym} -850 440 0 0 {name=ppin201 lab=VCMFB}
+C {opin.sym} -850 480 0 0 {name=ppin202 lab=VB1}
+C {opin.sym} -850 520 0 0 {name=ppin203 lab=VB2}
+C {opin.sym} -850 560 0 0 {name=ppin204 lab=VB3}
+C {opin.sym} -850 600 0 0 {name=ppin205 lab=VBNAB}
+C {opin.sym} -850 640 0 0 {name=ppin206 lab=VBPAB}
+C {opin.sym} -850 680 0 0 {name=ppin207 lab=R+}
+C {opin.sym} -850 720 0 0 {name=ppin208 lab=R-}
+C {lab_pin.sym} -30 -100 1 0 {name=lpin1 sig_type=std_logic lab=CMFB_P}
+N -60 100 -60 160 {lab=VCMFB}
+C {lab_pin.sym} -60 160 3 0 {name=lpin2 sig_type=std_logic lab=VCMFB}
+N -40 100 -40 160 {lab=VB1}
+C {lab_pin.sym} -40 160 3 0 {name=lpin3 sig_type=std_logic lab=VB1}
+N -20 100 -20 160 {lab=VB2}
+C {lab_pin.sym} -20 160 3 0 {name=lpin4 sig_type=std_logic lab=VB2}
+N 30 100 30 160 {lab=VB3}
+C {lab_pin.sym} 30 160 3 0 {name=lpin5 sig_type=std_logic lab=VB3}
+N 50 100 50 160 {lab=VBNAB}
+C {lab_pin.sym} 50 160 3 0 {name=lpin6 sig_type=std_logic lab=VBNAB}
+N 70 100 70 160 {lab=VBPAB}
+C {lab_pin.sym} 70 160 3 0 {name=lpin7 sig_type=std_logic lab=VBPAB}
