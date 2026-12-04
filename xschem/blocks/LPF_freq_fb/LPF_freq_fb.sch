@@ -102,17 +102,17 @@ C {iopin.sym} 350 -160 0 1 {name=p1 lab=IN+}
 C {iopin.sym} 990 -160 0 0 {name=p2 lab=OUT+}
 C {iopin.sym} 690 -400 0 0 {name=p3 lab=FB+}
 C {symbols/cap_mim_2f0fF.sym} 670 -350 0 0 {name=C1
-W=250e-6
-L=250e-6
+W=100u
+L=62.5u
 model=cap_mim_2f0fF
 spiceprefix=X
-m=1}
+m=10}
 C {symbols/cap_mim_2f0fF.sym} 970 70 0 0 {name=C2
-W=316e-6
-L=316e-6
+W=100u
+L=62.41u
 model=cap_mim_2f0fF
 spiceprefix=X
-m=1}
+m=16}
 C {blocks/transmission_gate/transmission_gate.sym} 670 -560 0 0 {name=x3}
 C {blocks/transmission_gate/transmission_gate.sym} 920 -300 0 1 {name=x4}
 C {blocks/transmission_gate/transmission_gate.sym} 920 -450 0 1 {name=x5}
@@ -139,12 +139,12 @@ C {lab_wire.sym} 420 -430 1 1 {name=p67 sig_type=std_logic lab=C1}
 C {lab_wire.sym} 920 -430 3 0 {name=p68 sig_type=std_logic lab=C1}
 C {lab_wire.sym} 420 -470 1 0 {name=p69 sig_type=std_logic lab=nC1}
 C {lab_wire.sym} 920 -470 3 1 {name=p70 sig_type=std_logic lab=nC1}
-C {lab_wire.sym} 520 -180 3 1 {name=p72 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 620 -180 3 1 {name=p73 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 720 -180 1 0 {name=p74 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 420 -180 3 1 {name=p75 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 820 -180 1 0 {name=p76 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 920 -180 1 0 {name=p77 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} 520 -180 3 1 {name=p72 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 620 -180 3 1 {name=p73 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 720 -180 1 0 {name=p74 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 420 -180 3 1 {name=p75 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 820 -180 1 0 {name=p76 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 920 -180 1 0 {name=p77 sig_type=std_logic lab=NSUP}
 C {lab_wire.sym} 400 -470 3 1 {name=p71 sig_type=std_logic lab=PSUP_LV}
 C {blocks/transmission_gate/transmission_gate.sym} 670 -240 1 0 {name=x6}
 C {blocks/transmission_gate/transmission_gate.sym} 970 -20 1 0 {name=x8}
@@ -224,11 +224,11 @@ C {iopin.sym} 350 160 2 0 {name=p22 lab=IN-}
 C {iopin.sym} 990 160 2 1 {name=p23 lab=OUT-}
 C {iopin.sym} 690 400 2 1 {name=p24 lab=FB-}
 C {symbols/cap_mim_2f0fF.sym} 670 350 2 1 {name=C3
-W=250e-6
-L=250e-6
+W=100u
+L=62.5u
 model=cap_mim_2f0fF
 spiceprefix=X
-m=1}
+m=10}
 C {blocks/transmission_gate/transmission_gate.sym} 670 560 2 1 {name=x7}
 C {blocks/transmission_gate/transmission_gate.sym} 920 300 2 0 {name=x9}
 C {blocks/transmission_gate/transmission_gate.sym} 920 450 2 0 {name=x10}
@@ -253,12 +253,12 @@ C {lab_wire.sym} 420 430 1 0 {name=p53 sig_type=std_logic lab=C1}
 C {lab_wire.sym} 920 430 3 1 {name=p54 sig_type=std_logic lab=C1}
 C {lab_wire.sym} 420 470 1 1 {name=p55 sig_type=std_logic lab=nC1}
 C {lab_wire.sym} 920 470 3 0 {name=p56 sig_type=std_logic lab=nC1}
-C {lab_wire.sym} 520 180 3 0 {name=p57 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 620 180 3 0 {name=p58 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 720 180 1 1 {name=p59 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 420 180 3 0 {name=p60 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 820 180 1 1 {name=p61 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} 920 180 1 1 {name=p62 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} 520 180 3 0 {name=p57 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 620 180 3 0 {name=p58 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 720 180 1 1 {name=p59 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 420 180 3 0 {name=p60 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 820 180 1 1 {name=p61 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} 920 180 1 1 {name=p62 sig_type=std_logic lab=NSUP}
 C {lab_wire.sym} 400 470 3 0 {name=p63 sig_type=std_logic lab=PSUP_LV}
 C {blocks/transmission_gate/transmission_gate.sym} 670 240 1 1 {name=x18}
 C {lab_wire.sym} 920 280 1 0 {name=p64 sig_type=std_logic lab=C2}

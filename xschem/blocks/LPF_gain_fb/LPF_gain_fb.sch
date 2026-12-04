@@ -13,12 +13,12 @@ N -160 0 -140 0 {lab=center}
 C {iopin.sym} -180 -80 0 1 {name=p1 lab=top}
 C {iopin.sym} -140 0 0 0 {name=p2 lab=center}
 C {iopin.sym} -180 90 0 1 {name=p3 lab=bottom}
-C {lab_wire.sym} -180 -40 0 0 {name=p10 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} -180 -40 0 0 {name=p10 sig_type=std_logic lab=NSUP}
 C {ipin.sym} -560 -50 0 0 {name=p6 lab=PSUP_LV}
 C {ipin.sym} -560 -30 0 0 {name=p7 lab=NSUP}
 C {lab_wire.sym} -560 -30 0 1 {name=p12 sig_type=std_logic lab=NSUP}
 C {lab_wire.sym} -560 -50 0 1 {name=p13 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -180 40 0 0 {name=p59 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} -180 40 0 0 {name=p59 sig_type=std_logic lab=NSUP}
 C {symbols/ppolyf_u_1k.sym} -160 40 0 0 {name=R14
 W=1e-6
 L=50e-6

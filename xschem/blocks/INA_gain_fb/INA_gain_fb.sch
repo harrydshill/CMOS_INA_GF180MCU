@@ -82,12 +82,12 @@ C {ipin.sym} -460 -60 0 0 {name=p6 lab=PSUP_LV}
 C {ipin.sym} -460 -40 0 0 {name=p7 lab=NSUP}
 C {lab_wire.sym} -460 -40 0 1 {name=p11 sig_type=std_logic lab=NSUP}
 C {lab_wire.sym} -460 -60 0 1 {name=p5 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 -200 0 0 {name=p14 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 -100 0 0 {name=p30 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 0 0 0 {name=p31 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} -20 -200 0 0 {name=p14 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 -100 0 0 {name=p30 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 0 0 0 {name=p31 sig_type=std_logic lab=NSUP}
 C {symbols/ppolyf_u_1k.sym} 0 -100 0 0 {name=R2
-W=1e-6
-L=1.7455e-6
+W=2e-6
+L=3.49e-6
 model=ppolyf_u_1k
 spiceprefix=X
 m=1
@@ -99,7 +99,7 @@ model=ppolyf_u_1k
 spiceprefix=X
 m=1
 }
-C {lab_wire.sym} -20 -300 0 0 {name=p27 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} -20 -300 0 0 {name=p27 sig_type=std_logic lab=NSUP}
 C {symbols/ppolyf_u_1k.sym} 0 -300 0 0 {name=R9
 W=1e-6
 L=17.095e-6
@@ -108,8 +108,8 @@ spiceprefix=X
 m=1
 }
 C {symbols/ppolyf_u_1k.sym} 0 0 0 0 {name=R3
-W=1e-6
-L=1.081e-6
+W=2e-6
+L=2.16e-6
 model=ppolyf_u_1k
 spiceprefix=X
 m=1
@@ -120,9 +120,9 @@ C {ipin.sym} -460 30 0 0 {name=p10 lab=CONF0}
 C {lab_wire.sym} -460 30 0 1 {name=p17 sig_type=std_logic lab=CONF0}
 C {ipin.sym} -460 70 0 0 {name=p9 lab=CONF2}
 C {lab_wire.sym} -460 70 0 1 {name=p29 sig_type=std_logic lab=CONF2}
-C {lab_wire.sym} -20 -600 0 0 {name=p12 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 -500 0 0 {name=p13 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 -400 0 0 {name=p16 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} -20 -600 0 0 {name=p12 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 -500 0 0 {name=p13 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 -400 0 0 {name=p16 sig_type=std_logic lab=NSUP}
 C {symbols/ppolyf_u_1k.sym} 0 -500 0 0 {name=R1
 W=1e-6
 L=174.55e-6
@@ -137,7 +137,7 @@ model=ppolyf_u_1k
 spiceprefix=X
 m=1
 }
-C {lab_wire.sym} -20 -700 0 0 {name=p18 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} -20 -700 0 0 {name=p18 sig_type=std_logic lab=NSUP}
 C {symbols/ppolyf_u_1k.sym} 0 -700 0 0 {name=R8
 W=1e-6
 L=1709.5e-6
@@ -173,13 +173,13 @@ C {lab_wire.sym} 0 50 0 0 {name=p47 sig_type=std_logic lab=TAP_7-
 }
 C {blocks/mux_3/mux_3.sym} 430 -400 0 0 {name=x1}
 C {blocks/mux_3/mux_3.sym} 430 400 2 1 {name=x2}
-C {lab_wire.sym} -20 200 0 0 {name=p19 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 100 0 0 {name=p20 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 300 0 0 {name=p21 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 600 0 0 {name=p22 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 500 0 0 {name=p23 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 400 0 0 {name=p32 sig_type=std_logic lab=PSUP_LV}
-C {lab_wire.sym} -20 700 0 0 {name=p34 sig_type=std_logic lab=PSUP_LV}
+C {lab_wire.sym} -20 200 0 0 {name=p19 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 100 0 0 {name=p20 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 300 0 0 {name=p21 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 600 0 0 {name=p22 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 500 0 0 {name=p23 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 400 0 0 {name=p32 sig_type=std_logic lab=NSUP}
+C {lab_wire.sym} -20 700 0 0 {name=p34 sig_type=std_logic lab=NSUP}
 C {lab_wire.sym} 0 650 0 0 {name=p48 sig_type=std_logic lab=TAP_1-}
 C {lab_wire.sym} 0 550 0 0 {name=p49 sig_type=std_logic lab=TAP_2-}
 C {lab_wire.sym} 0 450 0 0 {name=p50 sig_type=std_logic lab=TAP_3-}
@@ -188,8 +188,8 @@ C {lab_wire.sym} 0 250 0 0 {name=p52 sig_type=std_logic lab=TAP_5-}
 C {lab_wire.sym} 0 150 0 0 {name=p53 sig_type=std_logic lab=TAP_6-
 }
 C {symbols/ppolyf_u_1k.sym} 0 100 2 1 {name=R6
-W=1e-6
-L=1.7455e-6
+W=2e-6
+L=3.49e-6
 model=ppolyf_u_1k
 spiceprefix=X
 m=1

@@ -257,7 +257,7 @@ N 1290 -400 1390 -400 {lab=Vo+}
 N 1390 -400 1390 -380 {lab=Vo+}
 N 1390 -220 1390 -200 {lab=Vo-}
 N 1280 -220 1280 -200 {lab=Vo-}
-N 1260 -350 1260 -250 {lab=PSUP_LV}
+N 1260 -350 1260 -250 {lab=NSUP}
 N 1310 -300 1320 -300 {lab=Vcmfbref}
 N 1280 -400 1290 -400 {lab=Vo+}
 N 1240 -200 1390 -200 {lab=Vo-}
@@ -664,7 +664,7 @@ spiceprefix=X
 C {lab_pin.sym} 1620 -550 0 0 {name=p1 sig_type=std_logic lab=Vcmfb}
 C {lab_pin.sym} 670 -600 2 0 {name=p35 sig_type=std_logic lab=n6}
 C {lab_pin.sym} 840 -600 2 0 {name=p36 sig_type=std_logic lab=n7}
-C {lab_pin.sym} 1260 -250 2 1 {name=p53 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 1260 -250 2 1 {name=p53 sig_type=std_logic lab=NSUP}
 C {ipin.sym} 1640 -130 0 0 {name=p2 lab=CMFB_PROBE
 
 
@@ -864,9 +864,9 @@ model=cap_mim_2f0fF
 spiceprefix=X
 m=1
 }
-C {lab_pin.sym} 1010 -90 0 1 {name=p56 sig_type=std_logic lab=PSUP_LV
+C {lab_pin.sym} 1010 -90 0 1 {name=p56 sig_type=std_logic lab=NSUP
 L=100e-6}
-C {lab_pin.sym} 1330 -90 0 1 {name=p57 sig_type=std_logic lab=PSUP_LV
+C {lab_pin.sym} 1330 -90 0 1 {name=p57 sig_type=std_logic lab=NSUP
 L=100e-6}
 C {gf180mcu_fd_pr/cap_mim_2f0fF.sym} 1420 -70 3 1 {name=C6
 W=42e-6
@@ -1012,3 +1012,130 @@ C {lab_pin.sym} -300 70 0 0 {name=p924 sig_type=std_logic lab=NSUP}
 C {lab_pin.sym} -400 -80 2 0 {name=p12 sig_type=std_logic lab=vbnab}
 C {lab_pin.sym} -240 -550 0 1 {name=p22 sig_type=std_logic lab=vbpab}
 C {lab_pin.sym} -560 70 2 0 {name=p31 sig_type=std_logic lab=vb3}
+C {symbols/nfet_03v3.sym} 2000 -900 0 0 {name=MDUM_n_L2
+L=2u
+W=224u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {lab_pin.sym} 2020 -930 0 1 {name=pdum0_0 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 1980 -900 0 0 {name=pdum0_1 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2020 -870 0 1 {name=pdum0_2 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2020 -900 0 1 {name=pdum0_3 sig_type=std_logic lab=NSUP}
+C {symbols/nfet_03v3.sym} 2160 -900 0 0 {name=MDUM_n_L4
+L=4u
+W=48u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {lab_pin.sym} 2180 -930 0 1 {name=pdum1_0 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2140 -900 0 0 {name=pdum1_1 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2180 -870 0 1 {name=pdum1_2 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2180 -900 0 1 {name=pdum1_3 sig_type=std_logic lab=NSUP}
+C {symbols/nfet_03v3.sym} 2320 -900 0 0 {name=MDUM_n_L12
+L=12u
+W=8u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {lab_pin.sym} 2340 -930 0 1 {name=pdum2_0 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2300 -900 0 0 {name=pdum2_1 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2340 -870 0 1 {name=pdum2_2 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2340 -900 0 1 {name=pdum2_3 sig_type=std_logic lab=NSUP}
+C {symbols/nfet_03v3.sym} 2480 -900 0 0 {name=MDUM_n_L16
+L=16u
+W=184u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {lab_pin.sym} 2500 -930 0 1 {name=pdum3_0 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2460 -900 0 0 {name=pdum3_1 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2500 -870 0 1 {name=pdum3_2 sig_type=std_logic lab=NSUP}
+C {lab_pin.sym} 2500 -900 0 1 {name=pdum3_3 sig_type=std_logic lab=NSUP}
+C {symbols/pfet_03v3.sym} 2640 -900 0 0 {name=MDUM_p_L2
+L=2u
+W=416u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_03v3
+spiceprefix=X
+}
+C {lab_pin.sym} 2660 -930 0 1 {name=pdum4_0 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2620 -900 0 0 {name=pdum4_1 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2660 -870 0 1 {name=pdum4_2 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2660 -900 0 1 {name=pdum4_3 sig_type=std_logic lab=PSUP_LV}
+C {symbols/pfet_03v3.sym} 2800 -900 0 0 {name=MDUM_p_L4
+L=4u
+W=80u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_03v3
+spiceprefix=X
+}
+C {lab_pin.sym} 2820 -930 0 1 {name=pdum5_0 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2780 -900 0 0 {name=pdum5_1 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2820 -870 0 1 {name=pdum5_2 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2820 -900 0 1 {name=pdum5_3 sig_type=std_logic lab=PSUP_LV}
+C {symbols/pfet_03v3.sym} 2960 -900 0 0 {name=MDUM_p_L8
+L=8u
+W=96u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_03v3
+spiceprefix=X
+}
+C {lab_pin.sym} 2980 -930 0 1 {name=pdum6_0 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2940 -900 0 0 {name=pdum6_1 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2980 -870 0 1 {name=pdum6_2 sig_type=std_logic lab=PSUP_LV}
+C {lab_pin.sym} 2980 -900 0 1 {name=pdum6_3 sig_type=std_logic lab=PSUP_LV}
+T {Dummy devices: match the layout's edge dummies (all terminals on the rail). Added for LVS, 3 Dec 2026 (Claude).} 2000 -1000 0 0 0.3 0.3 {}

@@ -27,7 +27,7 @@ N -40 -150 -20 -150 {lab=IBIAS_INA}
 N -20 -150 -20 -130 {lab=IBIAS_INA}
 N 440 -150 460 -150 {lab=IBIAS_LPF}
 N 460 -150 460 -130 {lab=IBIAS_LPF}
-N -330 -10 -330 10 {lab=PSUP_LV}
+N -330 -10 -330 10 {lab=NSUP}
 N -300 -30 -120 -30 {lab=#net3}
 N -300 30 -120 30 {lab=#net4}
 C {ipin.sym} -360 -30 0 0 {name=p1 lab=IN+}
@@ -35,8 +35,6 @@ C {ipin.sym} -360 30 0 0 {name=p2 lab=IN-}
 C {lab_wire.sym} 40 -150 0 1 {name=p8 sig_type=std_logic lab=PSUP_LV
 }
 C {blocks/LPF/LPF.sym} 380 0 0 0 {name=x2}
-C {ipin.sym} -130 -440 2 1 {name=p11 lab=EN}
-C {ipin.sym} -130 -420 2 1 {name=p13 lab=N_EN}
 C {lab_wire.sym} -130 -440 0 1 {name=p12 sig_type=std_logic lab=EN}
 C {lab_wire.sym} -130 -420 0 1 {name=p14 sig_type=std_logic lab=N_EN}
 C {lab_wire.sym} -40 150 0 0 {name=p16 sig_type=std_logic lab=EN}
@@ -70,18 +68,18 @@ C {ipin.sym} -120 50 0 0 {name=p32 lab=INA_GAIN0}
 C {blocks/INA/INA.sym} -100 0 0 0 {name=x1}
 C {ipin.sym} -130 -380 2 1 {name=p33 lab=IBIAS_LPF}
 C {lab_wire.sym} -130 -380 0 1 {name=p34 sig_type=std_logic lab=IBIAS_LPF}
-C {lab_pin.sym} -330 0 2 0 {name=p56 sig_type=std_logic lab=PSUP_LV
+C {lab_pin.sym} -330 0 2 0 {name=p56 sig_type=std_logic lab=NSUP
 L=100e-6}
 C {symbols/ppolyf_u_1k.sym} -330 -30 1 1 {name=R2
-W=1e-6
-L=1e-6
+W=2e-6
+L=2e-6
 model=ppolyf_u_1k
 spiceprefix=X
 m=1
 }
 C {symbols/ppolyf_u_1k.sym} -330 30 1 0 {name=R1
-W=1e-6
-L=1e-6
+W=2e-6
+L=2e-6
 model=ppolyf_u_1k
 spiceprefix=X
 m=1
